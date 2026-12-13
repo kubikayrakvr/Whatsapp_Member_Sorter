@@ -1,0 +1,7 @@
+# Real member data never goes in the repo: only the fake samples in examples/
+*.csv
+*.xlsx
+!examples/*.csv
+results/
+__pycache__/
+.vscode/
